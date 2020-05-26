@@ -1,19 +1,20 @@
-`
 AaveKyberToUniswapWbtc.sol
->> https://etherscan.io/tx/0xc0276c7427aaea732967fae4aef8412d6b53d8ff5bde203a70cd7368c5ae36f2
+
+`>> https://etherscan.io/tx/0xc0276c7427aaea732967fae4aef8412d6b53d8ff5bde203a70cd7368c5ae36f2
 0xabf70eecc4ac79e8ec16e46c1656d20c65248d96
 Metadata of "aavekybertouniswapwbtc" was published successfully.
 browser/AaveKyberToUniswapWbtc.sol : 
 dweb:/ipfs/QmYHKogtH8FL8fkeHHcJ4v2DvU7UwAX1C5ggznVWtXHhz9
 metadata.json : 
-dweb:/ipfs/QmPkRDdAp4UsoygSMcBZpJBKfd1AH1zLity6oXAtTBuNZV
+dweb:/ipfs/QmPkRDdAp4UsoygSMcBZpJBKfd1AH1zLity6oXAtTBuNZV`
+`
 
 KyberToUniswapWbtc.sol
->> https://etherscan.io/tx/0x11e9b92454f3ff35370e9b6c114b75ea6d382fd3b6ce68eba3c11ec9be60f4a8
+
+`>> https://etherscan.io/tx/0x11e9b92454f3ff35370e9b6c114b75ea6d382fd3b6ce68eba3c11ec9be60f4a8
 0xec7afe503bd527090d8924271d86e87f709bf760
 Metadata of "kybertouniswapwbtc" was published successfully.
 browser/KyberToUniswapWbtc.sol : 
 dweb:/ipfs/QmecF8VukvdYE37WH3LbADDDCGmmTHf8J1wKm8RTYqM8ZA
 metadata.json : 
-dweb:/ipfs/QmY1Cyt76dFhqzk4S2MFioFH5MQ9DHddza7TaPEFCFjMqa
-`
+dweb:/ipfs/QmY1Cyt76dFhqzk4S2MFioFH5MQ9DHddza7TaPEFCFjMqa`
