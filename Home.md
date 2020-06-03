@@ -1,4 +1,5 @@
 ### AaveKyberToUniswapWbtc.sol
+These addresses are old contract, do not use them.
 
 `>> https://etherscan.io/tx/0xc0276c7427aaea732967fae4aef8412d6b53d8ff5bde203a70cd7368c5ae36f2`
 
@@ -12,6 +13,7 @@ dweb:/ipfs/QmPkRDdAp4UsoygSMcBZpJBKfd1AH1zLity6oXAtTBuNZV`
 `
 
 ### KyberToUniswapWbtc.sol
+These addresses are still valid.
 
 `>> https://etherscan.io/tx/0x11e9b92454f3ff35370e9b6c114b75ea6d382fd3b6ce68eba3c11ec9be60f4a8`
 
