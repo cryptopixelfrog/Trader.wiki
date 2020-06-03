@@ -1,3 +1,20 @@
+
+### Flattening the smart contract
+`$ truffle-flattener contracts/AaveKyberToUniswapWbtc.sol > AaveKyberToUniswapWbtc_flattener.sol`
+
+### AaveKyberToUniswapWbtc.sol
+`>> https://etherscan.io/tx/0xe40d4776b6a75edfe6a92da31ce582dbf781cf46e961a18d84bff30a3fdb8859`
+
+`0xC94D6F7844DB02Cacb65Db2dB6C10910a0a3dc65`
+
+`
+Metadata of "aavekybertouniswapwbtc" was published successfully.
+browser/AaveKyberToUniswapWbtc.sol : 
+dweb:/ipfs/QmUBGyetj3hTdxC78X3Ebajd53ymR4XsVz1G9khCS6EVXf
+metadata.json : 
+dweb:/ipfs/QmRK5gXqRpDVta6AGijNDrRFDAbX2tUXkxeAcuHLnQte7t
+`
+
 ### AaveKyberToUniswapWbtc.sol
 These addresses are old contract, do not use them.
 
